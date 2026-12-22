@@ -21,7 +21,7 @@ I like taking projects past the tutorial stage: real-time features, privacy rule
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/surendr7a/SafeCircle/main/docs/screenshots/sign-in.png" alt="Safe Circle sign-in screen" width="180">
-  <img src="https://raw.githubusercontent.com/surendr7a/SafeCircle/main/docs/screenshots/map-es.png" alt="Safe Circle map in Spanish and dark mode" width="180">
+  <img src="https://raw.githubusercontent.com/surendr7a/SafeCircle/main/docs/screenshots/sign-up.png" alt="Choosing family, just me or work crew at sign-up" width="180">
   <img src="https://raw.githubusercontent.com/surendr7a/SafeCircle/main/docs/screenshots/settings-es.png" alt="Safe Circle settings in Spanish" width="180">
 </p>
 
