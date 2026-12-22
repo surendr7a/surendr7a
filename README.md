@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/surendra-sunar-392a21401"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2" alt="Connect on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/surendra-b-k-392a21401"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2" alt="Connect on LinkedIn"></a>
   <a href="https://github.com/surendr7a/SafeCircle"><img src="https://img.shields.io/badge/Featured%20project-Safe%20Circle-3ECF8E" alt="Featured project: Safe Circle"></a>
 </p>
 
@@ -51,4 +51,4 @@ I like taking projects past the tutorial stage: real-time features, privacy rule
 
 ## Get in touch
 
-I'm open to full-stack, mobile and backend roles. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/surendra-sunar-392a21401).
+I'm open to full-stack, mobile and backend roles. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/surendra-b-k-392a21401).
